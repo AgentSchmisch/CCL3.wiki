@@ -18,8 +18,8 @@ The following test evaluates the usability of our food tracking app, trying to i
 ### Tasks:
 1. Add an item to your fridge, including name, quantity, expiration date, and a photo.
 2. Edit and delete a chosen food item.
-3. Generate a recipe with 3-5 expiring food items.
-4. Generate a recipe with 5-10 expiring food items.
+3. Generate a recipe with your expiring food items.
+4. Generate another recipe using the items provided.
 
 ### Metrics:
 
