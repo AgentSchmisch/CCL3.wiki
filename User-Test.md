@@ -3,7 +3,7 @@
 ## Test Design
 
 ### Purpose:
-The following test evaluates the usability of our food tracking app, trying to identify issues related to tracking the food items and assessing the effectiveness of the app’s recipe generation feature.
+The following test evaluates the usability of our food tracking app, trying to identify issues related to tracking the food items and assessing the effectiveness of the app’s recipe generation feature. The user will be using two different devices, one with a few food items and one with many food items.
 
 ### Goals:
 - Assess the ease of inputting and managing the food items in the app.
@@ -19,7 +19,7 @@ The following test evaluates the usability of our food tracking app, trying to i
 1. Add an item to your fridge, including name, quantity, expiration date, and a photo.
 2. Edit and delete a chosen food item.
 3. Generate a recipe with your expiring food items.
-4. Based on the updated list of food items, generate another recipe.
+4. Now use the app on the other device and generate a recipe again.
 
 ### Metrics:
 
