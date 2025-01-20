@@ -61,4 +61,3 @@ How does the complexity of the recipe instructions affect user satisfaction with
 
 ### Research methods:
 - Post task questionnaire (Microsoft forms)
-- Likert scale
