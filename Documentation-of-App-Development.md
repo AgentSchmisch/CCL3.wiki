@@ -1,6 +1,9 @@
 # App concept
 [CCL 3 Pitch.pdf](https://github.com/user-attachments/files/18520971/CCL.3.Pitch.pdf)
 
+# App Database design
+
+![WhatsApp Image 2025-01-23 at 14 34 55](https://github.com/user-attachments/assets/9f28ddf9-aa96-40c4-ba2f-b7a77d43994a)
 
 
 # Reflection on CCL 3
