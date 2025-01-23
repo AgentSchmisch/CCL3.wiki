@@ -1,3 +1,8 @@
+# App concept
+[CCL 3 Pitch.pdf](https://github.com/user-attachments/files/18520971/CCL.3.Pitch.pdf)
+
+
+
 # Reflection on CCL 3
 
 ## Jakub's Reflection
