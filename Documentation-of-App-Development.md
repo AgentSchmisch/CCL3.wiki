@@ -46,3 +46,4 @@ The app matches its initial concept quite well. Some screen elements were rearra
 - Improve the UI even more.
 - Add a filter for the items in the fridge.
 - Add a new shopping list page that contains all the missing ingredients in a recipe.
+
