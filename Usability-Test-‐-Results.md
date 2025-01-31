@@ -3,6 +3,7 @@
 The User test was performed with 5 participants
 ## Age
 The majority of participants (80%) are in the age range of 18-25, only 20% of the participants are in the age range of 26-35
+![](https://github.com/AgentSchmisch/CCL3/blob/gh-pages/photos/user_age_dist.png)
 ## Key Results
 ### Ease of Use and Clarity
 >  Most of the participants rated the app as easy to use and clear, there were some neutral or negative points on certain features
